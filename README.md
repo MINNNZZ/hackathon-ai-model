@@ -152,17 +152,4 @@ ai-jailbreak-detection/
 │   └── model_pipeline.png
 └── data/
     └── README.md
-    git clone https://github.com/YOUR_USERNAME/ai-jailbreak-detection.git
-cd ai-jailbreak-detection
-pip install -r requirements.txt
-DATA_DIR = "YOUR_DATA_DIRECTORY"
-train.csv
-test.csv
-python ai_jailbreak_detection.py
-submission.csv
-pandas
-numpy
-scipy
-scikit-learn
-lightgbm
-jupyter
+   
